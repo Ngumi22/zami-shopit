@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "zami-shopit",
   "private": true,
   "scripts": {
     "build": "turbo run build",
